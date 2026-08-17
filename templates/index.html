@@ -1,0 +1,19 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Project</title>
+</head>
+<body>
+    {% include 'navbar.html' %}
+    <h1>Hello {{first_name}} </h1>
+    <button onclick="showMessage()">Click me</button>
+
+    <p id="message"></p>
+    <script>
+        function showMessage(){
+            document.getElementById("message").innerText="Button clicked"
+        }
+    </script>
+</body>
+</html>
